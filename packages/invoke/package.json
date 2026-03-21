@@ -1,0 +1,20 @@
+{
+  "name": "@lodash-modularized/invoke",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xsfj/lodash-modularized"
+  },
+  "keywords": [
+    "lodash",
+    "lodash-modularized",
+    "stdlib",
+    "lodash-es"
+  ],
+  "author": "Fox Jones",
+  "license": "MIT",
+  "dependencies": {
+    "lodash": "^4.17.23"
+  }
+}
